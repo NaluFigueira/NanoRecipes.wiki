@@ -1,1 +1,1 @@
-Welcome to the GerenciadorRefeicoes wiki!
+Welcome to the NanoRecipes wiki!
